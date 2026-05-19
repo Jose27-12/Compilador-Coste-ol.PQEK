@@ -1,0 +1,29 @@
+// ══════════════════════════════════════
+// Ejemplo 2: Operaciones y expresiones
+// ══════════════════════════════════════
+
+num1 Entero;
+num2 Entero;
+num3 Entero;
+resultado Real;
+nombre Texto;
+
+// Captura de valores
+num1= Captura.Entero();
+num2= Captura.Entero();
+num3= Captura.Entero();
+nombre= Captura.Texto();
+
+// Operaciones aritméticas
+resultado=num1+(num2*num3);
+resultado=num1-num2;
+resultado=num1*num2;
+resultado=num1/num2;
+
+// Asignación de literales
+nombre="Barranquilla";
+resultado=3.1416;
+
+// Salida de datos
+Mensaje.Texto("El resultado es:");
+Mensaje.Texto("Programa terminado");
